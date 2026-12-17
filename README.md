@@ -22,6 +22,7 @@ Fase 1, documentos versões 0.2 e 0.3 aguardando revisão do fundador. Nenhum c�
 | 5. Protocolo do Experimento 001 | [experiments/001-memory-continuity/protocol.md](experiments/001-memory-continuity/protocol.md) |
 | Trilha lateral: Experimento 006 (inversões de bits) | [experiments/006-bitflip-resilience/protocol.md](experiments/006-bitflip-resilience/protocol.md) |
 | 6. Plano de execução | [docs/execution-plan.md](docs/execution-plan.md) |
+| Reflexão interna 001: a "catástrofe" e a tese da extensão | [docs/reflexoes/001-catastrofe-e-extensao.md](docs/reflexoes/001-catastrofe-e-extensao.md) |
 
 ## Princípios em uma linha cada
 
