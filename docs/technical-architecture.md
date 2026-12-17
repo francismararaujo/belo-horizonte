@@ -141,7 +141,7 @@ Implementação: funções Python simples. Sem framework de agentes nesta fase. 
 | Configuração | YAML | experimentos declarativos |
 | Testes | pytest | testes da memória e do runner |
 | Análise | pandas, scipy, matplotlib | estatística e gráficos |
-| Versionamento | Git (repositório **privado e pessoal**) | rastreabilidade |
+| Versionamento | Git (repositório **público** no GitHub) | rastreabilidade |
 | Segredos | arquivo `.env` fora do Git | chaves de API pessoais |
 
 ## 5. Estrutura do repositório (revisada)
@@ -158,6 +158,7 @@ BELO-HORIZONTE/
     execution-plan.md
     ethics-and-safety.md        (Fase 1, semana 1)
     decisions/                  (registro de decisões, ADRs)
+    reflexoes/                  (reflexões internas; não são protocolos nem resultados)
   src/bh/
     models/        (Camada 2)
     runtime/       (Camada 7: log, cache, orçamento)
@@ -166,11 +167,15 @@ BELO-HORIZONTE/
     orchestration/ (Camada 1)
     eval/          (Camada 6)
   experiments/
+    000-pipeline-validation/    (validação do pipeline, sem hipótese)
+      protocol.md
     001-memory-continuity/
       protocol.md
       config.yaml
       corpus/
       answer_key/
+    006-bitflip-resilience/     (trilha lateral, esboço)
+      protocol.md
   data/sources/manifest.csv
   knowledge/
   tests/
