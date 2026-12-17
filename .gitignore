@@ -1,0 +1,19 @@
+# Segredos
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Dados e resultados grandes (ficam fora do Git)
+results/
+*.sqlite
+*.db
+
+# Sistema
+.DS_Store

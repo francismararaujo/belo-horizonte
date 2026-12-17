@@ -141,7 +141,7 @@ Implementação: funções Python simples. Sem framework de agentes nesta fase. 
 | Configuração | YAML | experimentos declarativos |
 | Testes | pytest | testes da memória e do runner |
 | Análise | pandas, scipy, matplotlib | estatística e gráficos |
-| Versionamento | Git (repositório **privado e pessoal**) | rastreabilidade |
+| Versionamento | Git (repositório **público** no GitHub) | rastreabilidade |
 | Segredos | arquivo `.env` fora do Git | chaves de API pessoais |
 
 ## 5. Estrutura do repositório (revisada)
