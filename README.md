@@ -31,6 +31,8 @@ Fase 1. Os documentos estão nas versões 0.2 e 0.3, aguardando revisão do fund
 
 ```
 docs/                     documentos fundadores, hipóteses, agenda, bibliografia, arquitetura, plano
+  decisions/              registro de decisões (ADRs)
+  reflexoes/              reflexões internas (não são protocolos nem resultados)
 experiments/
   000-pipeline-validation/  validação do pipeline com benchmark público
   001-memory-continuity/    memória e continuidade da pesquisa

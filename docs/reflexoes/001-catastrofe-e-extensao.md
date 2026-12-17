@@ -1,6 +1,6 @@
 # BELO HORIZONTE: Reflexão 001, a "catástrofe" e a tese da extensão
 
-Versão 0.1, 17 de dezembro de 2026
+Versão 0.2, 17 de dezembro de 2026 (seção 2 revisada)
 Status: rascunho para revisão do fundador
 Natureza: reflexão **interna** (ver `founding-charter.md`, seção 14). Não é protocolo, não é resultado e não altera nenhuma regra operacional.
 
@@ -19,19 +19,29 @@ Este documento organiza a resposta. Não a encerra.
 
 ## 2. O que foi noticiado
 
-Os fatos abaixo vêm de **reportagens**. O relatório original da Anthropic (descrito pela imprensa como tendo 81 páginas) **não foi lido** para este documento, e a conferência com a fonte primária está pendente (princípio 7 do laboratório).
+Os fatos abaixo vêm de **reportagens**, conferidas em 17/12/2026. O relatório original de dezembro da Anthropic (descrito pela imprensa como tendo 81 páginas) **não foi lido** para este documento, e a conferência com a fonte primária está pendente (princípio 7 do laboratório).
 
-- **[EVIDÊNCIA, fonte secundária]** O risco catastrófico da automação de pesquisa e desenvolvimento de IA passou de "baixo" para "incerto". O risco de desalinhamento passou de "muito baixo" para "baixo".
-- **[EVIDÊNCIA, fonte secundária]** A mudança foi atribuída ao "Model 7", modelo interno, descrito como substancialmente mais capaz que os avaliados em agosto, o que dificulta ter confiança nas avaliações.
-- **[EVIDÊNCIA, fonte secundária]** A empresa adiou o início do treinamento do próximo modelo de novembro de 2026 para janeiro de 2027 (ou mais tarde) e testa uma espera de 14 dias antes de usar modelos de fronteira em pesquisa de capacidades.
+- **[EVIDÊNCIA, fonte secundária]** O risco catastrófico da automação de pesquisa e desenvolvimento de IA passou de "baixo" para "incerto".
+- **[EVIDÊNCIA, fonte secundária, com divergência]** Sobre o risco de desalinhamento, as reportagens não concordam. Al Jazeera e Crypto Briefing dizem que passou de "muito baixo" para "baixo". A CryptoSlate diz que a nota permaneceu "baixo", mas que o risco avaliado aumentou desde agosto. Só o relatório original resolve a divergência.
+- **[EVIDÊNCIA, fonte secundária]** A mudança foi atribuída ao "Model 7", modelo interno, descrito como substancialmente mais capaz que os avaliados em agosto, o que dificulta ter confiança nas avaliações. Segundo as reportagens, nenhum incidente específico motivou a revisão, e o julgamento depende em parte de avaliação subjetiva.
+- **[EVIDÊNCIA, fonte secundária]** A Anthropic diz não ter visto, em semanas de uso interno, sinal claro de que o Model 7 tenha tentado agir de forma não autorizada. Diz também que não poderia garantir que seus controles impediriam ou detectariam um uso interno não autorizado, se o modelo direcionasse toda a sua capacidade para isso. Manchetes como "a IA pode se implantar sozinha" são interpretação jornalística desse cenário hipotético, não um evento observado.
+- **[EVIDÊNCIA, fonte secundária]** Medidas anunciadas: o início do treinamento do próximo modelo foi adiado para janeiro de 2027 ou mais tarde; mais de 100 pessoas foram remanejadas para alinhamento e segurança; os modelos mais capazes passam a rodar em clusters de computação restritos; e está em teste uma espera de 14 dias antes de usar modelos de fronteira em pesquisa de capacidades.
 - **[EVIDÊNCIA, fonte secundária]** "Incerto" significa que a empresa não consegue mais defender "baixo" com confiança, mas considera "médio" ou "alto" um exagero. A definição de risco catastrófico inclui ameaças existenciais ou a desestabilização de sistemas globais, sem probabilidade numérica.
+- **[EVIDÊNCIA, fonte secundária]** Houve reações críticas de pesquisadores independentes. Roman Yampolskiy (Universidade de Louisville) chamou a atualização de "profundamente preocupante" e defendeu que o ônus da prova seja dos desenvolvedores. David Krueger disse que não há plano crível para manter a IA avançada sob controle.
 - **[DESCONHECIDO]** Se a avaliação da empresa está certa, subestima ou superestima o risco. É autoavaliação, sem verificação independente.
 
 Fontes consultadas (secundárias):
 
 - Al Jazeera, 11/12/2026: https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment
+- CryptoSlate: https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/
+- Crypto Briefing: https://cryptobriefing.com/anthropic-raises-misalignment-risk-low/
 - Neoteo, sobre a atualização de 10/12/2026: https://www.neoteo.com/en/anthropic-rates-automated-ai-rd-risk-uncertain
 - The Decoder, via tbreak: https://tbreak.com/anthropic-automated-ai-research-risk-uncertain/
+
+Fontes primárias para a conferência pendente:
+
+- Relatório de Risco de agosto de 2026 (versão com trechos ocultados), ponto de partida das comparações (endereço citado no LessWrong, ainda não aberto): https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf
+- Atualização de dezembro de 2026: endereço ainda não localizado.
 
 ## 3. E se a catástrofe não for uma catástrofe?
 
@@ -83,12 +93,13 @@ Observações:
 ## 6. Limites e ressalvas
 
 - **Conflito de interesse.** O Claude, que ajudou a redigir este documento, é produzido pela Anthropic, empresa cujo relatório motivou a reflexão, e é um sistema de IA discutindo se sistemas de IA devem ser limitados. Seu julgamento aqui deve ser lido com esse viés em mente.
-- As fontes são secundárias e foram buscadas em um único dia.
+- As fontes são secundárias, foram buscadas em um único dia e divergem em pelo menos um ponto (seção 2).
 - Os critérios das seções 3 e 5 são propostas de trabalho, não resultados.
 - Não há consenso científico sobre a probabilidade dos cenários catastróficos, nem sobre se eles seriam de fato catastróficos.
 
 ## 7. Decisões pendentes (fundador)
 
-1. Conferir os números e as definições no relatório original da Anthropic e atualizar a seção 2.
+1. Conferir os números e as definições no relatório original da Anthropic, resolver a divergência sobre o risco de desalinhamento e atualizar a seção 2.
+4. Decidir se esta reflexão pode ficar no repositório, que agora é público. A seção 14 do documento fundador trata reflexões sobre a tese como material interno.
 2. Decidir se os indicadores da seção 5 viram uma nova linha de pesquisa (por exemplo, uma hipótese H6 sobre corrigibilidade e consistência) ou permanecem como nota filosófica.
 3. Decidir se esta reflexão fica só no registro interno ou se parte dela entra no documento fundador (seção 8).
