@@ -100,6 +100,6 @@ Observações:
 ## 7. Decisões pendentes (fundador)
 
 1. Conferir os números e as definições no relatório original da Anthropic, resolver a divergência sobre o risco de desalinhamento e atualizar a seção 2.
-4. Decidir se esta reflexão pode ficar no repositório, que agora é público. A seção 14 do documento fundador trata reflexões sobre a tese como material interno.
+4. ~~Decidir se esta reflexão vai para o main.~~ Decidido em 17/12/2026: fica fora do main, neste ramo (ver `docs/decisions/0001-reflexao-001-fora-do-main.md`). Segue em aberto se ela deve sair do repositório público.
 2. Decidir se os indicadores da seção 5 viram uma nova linha de pesquisa (por exemplo, uma hipótese H6 sobre corrigibilidade e consistência) ou permanecem como nota filosófica.
 3. Decidir se esta reflexão fica só no registro interno ou se parte dela entra no documento fundador (seção 8).
