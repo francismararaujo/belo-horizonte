@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o com os dados abaixo."
+title: "BELO HORIZONTE: laboratório de pesquisa sobre a continuidade da inteligência em sistemas não biológicos"
+type: software
+authors:
+  - family-names: "Araujo"
+    given-names: "Francismar"
+repository-code: "https://github.com/francismararaujo/belo-horizonte"
+license: CC-BY-4.0
+version: "0.3"
+date-released: "2026-12-17"
+keywords:
+  - artificial intelligence
+  - memory
+  - multi-agent systems
+  - research methodology
+  - pre-registration
